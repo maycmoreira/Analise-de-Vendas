@@ -1,0 +1,17 @@
+data,vendedor,produto,quantidade,valor_total,regiao
+2024-01-01,João,Notebook,2,5000,Sul
+2024-01-01,Maria,Tablet,3,1500,Norte
+2024-01-02,Pedro,Smartphone,5,7500,Sudeste
+2024-01-02,Ana,Notebook,1,2500,Sul
+2024-01-03,João,Tablet,4,2000,Norte
+2024-01-03,Maria,Smartphone,2,3000,Sudeste
+2024-01-04,Pedro,Notebook,3,7500,Sul
+2024-01-04,Ana,Tablet,2,1000,Norte
+2024-01-05,João,Smartphone,4,6000,Sudeste
+2024-01-05,Maria,Notebook,1,2500,Sul
+2024-01-06,Pedro,Tablet,3,1500,Norte
+2024-01-06,Ana,Smartphone,2,3000,Sudeste
+2024-01-07,João,Notebook,2,5000,Sul
+2024-01-07,Maria,Tablet,4,2000,Norte
+2024-01-08,Pedro,Smartphone,3,4500,Sudeste
+2024-01-08,Ana,Notebook,1,2500,Sul
